@@ -1,0 +1,1 @@
+smoke: app alive for the full 4s timeout window (exit 124 = timed out as designed), zero glib criticals/errors under the off-screen broadway backend

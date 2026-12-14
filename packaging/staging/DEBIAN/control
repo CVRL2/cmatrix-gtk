@@ -1,0 +1,13 @@
+Package: cmatrix-gtk
+Version: 0.1.0
+Section: universe/misc
+Priority: optional
+Architecture: arm64
+Installed-Size: 124
+Depends: libc6 (>= 2.38), libgtk-4-1 (>= 4.10), libpango-1.0-0
+Maintainer: delta fleet local build <agent@mac01.local>
+Description: Digital rain as a native GNOME app (cmatrix simulation core)
+ GTK4 frontend linking the curses-free cmatrix simulation core: green ASCII
+ rain on black in its own window, own application identity, no terminal.
+ Keys: q/Escape close, p pauses, 0-9 set the pace (floored at 2).
+ Source: https://github.com/CVRL2/cmatrix-gtk

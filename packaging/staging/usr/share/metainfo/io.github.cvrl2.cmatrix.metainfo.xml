@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.cvrl2.cmatrix</id>
+  <name>CMatrix</name>
+  <summary>Digital rain as a native GNOME app</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <description>
+    <p>The Matrix digital rain running as a real desktop application: its
+    own window, its own identity, no terminal. Links the curses-free
+    cmatrix simulation core shared with the terminal frontend.</p>
+  </description>
+  <launchable type="desktop-id">io.github.cvrl2.cmatrix.desktop</launchable>
+  <releases>
+    <release version="0.1.0" date="2026-12-13">
+      <description><p>First native frontend: GTK4 drawing surface over the
+      pure simulation core, upstream-exact glyph rendering, pace floored at
+      2 like the terminal app.</p></description>
+    </release>
+  </releases>
+</component>

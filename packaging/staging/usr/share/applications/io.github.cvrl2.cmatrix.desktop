@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=CMatrix
+GenericName=Digital rain
+Comment=The Matrix rain as a native GNOME app
+Exec=cmatrix-gtk
+TryExec=cmatrix-gtk
+Terminal=false
+Icon=io.github.cvrl2.cmatrix
+Categories=Utility;
+Keywords=matrix;rain;screensaver;
+StartupNotify=true
+StartupWMClass=io.github.cvrl2.cmatrix
